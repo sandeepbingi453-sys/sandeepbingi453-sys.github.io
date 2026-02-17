@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        
+
+        *{
+            font-family: "Montserrat", sans-serif;
+            /* margin: 0px;
+            padding: 0px; */
+        }
+        body{
+          margin: 0px;
+            padding: 0px;   
+        }
+        #nav{
+                   border: 1px solid;
+                   width: 100%;
+                   height: 5em;
+                   display: flex;
+                   justify-content: space-around;
+                   background-color:  #0c1623;
+                   position: sticky;
+                   top: 0px;
+                   z-index: 3;
+        }
+        #forma{
+            text-align: center;
+           width:10%;
+           height:5em;
+           /* border: 1px solid white; */
+           display: inline-block;
+           color: white;
+           transition: 1s;
+        } 
+
+        #forma:hover{
+            transform: scale(1.25);
+        }
+
+        #nav_ul{
+               width:50%;
+           height:5em;
+           /* border: 1px solid white; */
+            display: inline-block;
+        }
+        #get_logo{
+           width:10%;
+           height:5em;
+           /* border: 1px solid white; */
+            display: inline-block;
+             display: flex;
+             align-items: center;
+             justify-content: center;
+        }
+        #nav_ul ul li{
+            font-size: 1.2em;
+            padding: 0.75em;
+            display: inline-block;
+             color: white;
+             transition: 0.5s;
+        }
+
+         #nav_ul ul li:hover{
+            transform: scale(1.15);
+            color:#208bf4;
+            border-bottom: 1px solid white;
+         }
+
+        #get_logo button{
+            
+            background-color: rgb(51, 142, 223);
+            color: white;
+            font-size: 1em;
+           width: 8.5em;
+           height: 2.5rem;
+           border-radius: 0.5em;
+           transition: 2s;
+        }
+        
+        #get_logo button:hover{
+              box-shadow: 0px 0px 10px 5px rgb(1, 203, 253); 
+        }
+        #get_logo i{
+            color: white;
+            display: none;
+        }
+
+        #body1{
+            width: 100%;
+            height: 40em;
+            /* border: 2px solid ; */
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: #020c19
+
+        }
+        #body1 #new_feature_launch{
+                width: 50%;
+            height: 27.5em;
+            /* border: 2px solid ; */
+            box-sizing: border-box;
+        }
+        #body1 #picture{
+              width: 30%;
+            height: 27.5em;
+            /* border: 2px solid ; */
+            box-sizing: border-box;
+            position: relative;
+        }
+         #body1 #new_feature_launch #text{
+            border: 1px solid;
+            display: inline-block;
+            padding: 0.5em 1em;
+            margin-top: 0.75em ;
+            border-radius: 1em;
+            background-color: rgb(34, 35, 48);
+            font-size: 0.8em;
+            
+         }
+          #body1 #new_feature_launch #text b{
+            margin: 0px;
+            padding: 0px;
+            color:#007aff;
+            
+          }
+         #body1 #new_feature_launch h1{
+            font-size: 3.5em;
+            margin-top: 0.5em;
+            color: white;
+         }
+          #body1 #new_feature_launch p{
+               margin-top: 1em;
+               line-height: 1.5em;
+               font-size: 1em;
+                color: white;
+          }
+           #body1 #new_feature_launch #button1{
+              /* border: 1px solid ; */
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+              margin-top: 2em;
+              border-radius: 0.5em;
+              color: white;
+               background-color: rgb(30, 104, 200);
+               transition:1s
+               
+           }
+
+           #body1 #new_feature_launch #button1:hover{
+
+            transform: scale(1.08);
+           }
+
+           #body1 #new_feature_launch #button1 b .material-symbols-outlined{
+                  transform: translateY(0.3em);
+                  /* border: 1px solid; */
+                  margin:0px;
+                  padding:0px;
+           }
+           #body1 #new_feature_launch #button2{
+               border: 1px solid ;
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+              margin-top: 2em;
+               border-radius: 0.5em;
+               color: rgb(255, 255, 255);
+               background-color:rgb(55, 54, 54) ;
+               opacity: 0.9;
+               margin-left: 0.5em;
+               
+           }
+           #body1 #new_feature_launch #button2 b .material-symbols-outlined{
+                transform: translateY(0.3em);
+           }
+            #body1 #picture img{
+                width :90%;
+                height: 90%;
+            }
+
+
+
+             #body1 #picture #picture_icons #growth_icon #svg{
+                color: rgba(39, 218, 57, 0.933);
+                font-size: 1.5em;
+                margin-right: 0.5em;
+               /* background-color: #97e5ab; */
+               background: blur;
+               padding: 0.3em;
+               border-radius: 4px;
+               background: rgba(94, 214, 122, 0.145);
+               backdrop-filter: blur(12px);
+             }
+             /* #body1 #picture  #picture_icons #growth_icon_text{
+                color: white;
+             } */
+             #body1 #picture  #picture_icons #growth_icon_text b{
+                color: white;
+             }
+             #body1 #picture  #picture_icons #growth_icon_text p{
+                color: white;
+                font-size: 0.75em;
+                line-height: 0em;
+                padding: 0px;
+             }
+             #body1 #picture  #picture_icons{
+                display: flex;
+                position: absolute;
+                top: 5em;
+                left: -3em;
+                /* border: 1px solid white; */
+                padding: 1em 1.25em;
+                background: rgba(255, 255, 255, 0.093);
+                backdrop-filter: blur(12px);
+                border-radius: 0.75em;
+             }
+             
+
+
+
+
+              #body1 #picture #picture_icons2 #growth_icon #svg{
+                color:#f59e08;
+                font-size: 1.5em;
+                margin-right: 0.5em;
+               /* background-color: #97e5ab; */
+               background: blur;
+               padding: 0.3em;
+               border-radius: 4px;
+               background: rgba(180, 214, 94, 0.145);
+               backdrop-filter: blur(12px);
+             }
+             /* #body1 #picture  #picture_icons #growth_icon_text{
+                color: white;
+             } */
+             #body1 #picture  #picture_icons2 #growth_icon_text b{
+                color: white;
+             }
+             #body1 #picture  #picture_icons2 #growth_icon_text p{
+                color: white;
+                font-size: 0.75em;
+                line-height: 0em;
+                padding: 0px;
+             }
+             #body1 #picture  #picture_icons2{
+                display: flex;
+                position: absolute;
+                top: 20em;
+                left: -3em;
+                /* border: 1px solid white; */
+                padding: 1em 1.25em;
+                background: rgba(255, 255, 255, 0.093);
+                backdrop-filter: blur(12px);
+                border-radius: 0.75em;
+             }
+             
+
+
+
+              #body1 #picture #picture_icons3 #growth_icon #svg{
+                color: #208bf4;
+                font-size: 1.5em;
+                margin-right: 0.5em;
+               /* background-color: #97e5ab; */
+               background: blur;
+               padding: 0.3em;
+               border-radius: 4px;
+               background: rgba(112, 94, 214, 0.145);
+               backdrop-filter: blur(12px);
+             }
+             /* #body1 #picture  #picture_icons #growth_icon_text{
+                color: white;
+             } */
+             #body1 #picture  #picture_icons3 #growth_icon_text b{
+                color: white;
+             }
+             #body1 #picture  #picture_icons3 #growth_icon_text p{
+                color: white;
+                font-size: 0.75em;
+                line-height: 0em;
+                padding: 0px;
+             }
+             #body1 #picture  #picture_icons3{
+                display: flex;
+                position: absolute;
+                top: 15em;
+                right: 0em;
+                /* border: 1px solid white; */
+                padding: 1em 1.25em;
+                background: rgba(255, 255, 255, 0.093);
+                backdrop-filter: blur(12px);
+                border-radius: 0.75em;
+             }
+             
+
+
+             .floating_icons{
+                animation: san 5s ease-in-out infinite;
+             }
+             @keyframes san{
+                0%{
+                    transform: translateY(0em);
+                }
+                50%{
+                    transform: translateY(-1.25em);
+                }
+             }
+            
+
+
+
+
+
+
+
+             @media  (max-width:1480px) {
+                #nav_ul ul li{
+                    font-size: 1em;
+                }
+             }
+
+
+
+
+
+
+
+
+             @media  (max-width:1350px) {
+                #nav_ul ul li{
+                    font-size: 0.75em;
+                }
+             }
+
+             
+              @media  (max-width:1000px) {
+                #nav_ul ul li{
+                    display:none
+                }
+
+                #get_logo{
+                    width: 15%;
+                }
+                #get_logo button{
+                    transform: translateX(-5em);
+                }
+                #forma{
+                    transform: translateX(5em);
+                }
+                #get_logo i{
+                    color:white;
+                    display: block;
+                    font-size: 2em;
+                }
+                 #get_logo i:hover{
+                    color:rgb(77, 154, 226);
+                }
+                 
+             }
+  #nav_display{
+    width:7em;
+     background-color: #020c19;
+    border: 0.25px solid rgb(0, 0, 0);
+     position: absolute;
+    top: 6em;
+    right: 3em;
+    z-index: 2;
+    display:none;
+  }  
+  #nav_display ul{
+     margin:0px;
+    padding:0px;
+
+  }         
+#nav_display ul li{
+    display: inline-block;
+    padding:0.25em;
+    font-size: 1.25em;
+    margin:0px;
+    
+    background-color: #020c19;
+    color:white;
+    width: 7em;
+    
+
+}
+
+
+
+/* second section */
+            #section2{
+                width: 100%;
+                height: 107vh;
+                border: 1px solid;
+                display: flex;
+                justify-content: space-evenly;
+                background-color: #0b1727;
+            }
+             #section2 #flex_box1{
+                width: 40%;
+                height: 100vh;
+                /* border: 1px solid; */
+            }
+             #section2 #flex_box2{
+                width: 40%;
+                height: 100vh;
+                /* border: 1px solid; */
+                position: relative;
+            }
+
+             #section2 #flex_box1 #About_us{
+            /* border: 1px solid; */
+            display: inline-block;
+            padding: 0.5em 1em;
+            margin-top: 5em ;
+            border-radius: 1em;
+            background: color-mix(in srgb, #208bf4, transparent 90%);
+            font-size: 0.8em;
+            
+         }
+
+              #section2 #flex_box1 #About_us b{
+            margin: 0px;
+            padding: 0px;
+            color:#007aff;
+            font-size: 1.15em;
+          }
+        #section2 #flex_box1 #heading{
+            font-size: 2.75em;
+            margin-top: 0.5em;
+            color: white;
+        }
+         #section2 #flex_box1 #description{
+             margin-top: 1em;
+               line-height: 1.75em;
+               font-size: 1.em;
+                color: rgba(255, 255, 255, 0.401);
+         }
+         #four_boxes{
+            width: 100%;
+            height: 14em;
+            border: 1px solid white;
+            border-radius: 0.5em;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: ifr ifr;
+             background: color-mix(in srgb, #208bf4, transparent 90%);
+           
+         }
+         #section2 #flex_box1 #four_boxes .four_boxes{
+            /* border: 1px solid rgb(169, 64, 64); */
+            height:5em;
+            margin: 1em;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+          }
+          #section2 #flex_box1 #four_boxes .four_boxes h1{
+            margin: 0px;
+            text-align: center;
+            color: rgb(51, 142, 223);
+            font-size: 2.5em;
+            /* border: 1px solid white; */
+          }
+          #section2 #flex_box1 #four_boxes .four_boxes p{
+            /* border: 1px solid white; */
+            margin: 0px;
+            line-height: 2em;
+            color: rgba(255, 255, 255, 0.401);
+          }
+
+           #section2 #flex_box1 #two_icons{
+            margin-top: 0.5em;
+            width:100%;
+            /* border: 1px solid; */
+            display: flex;
+            
+            justify-content: space-evenly;
+            flex-direction: column;
+            /* border: 1px solid white;  */
+            height: 10em;
+           }
+            #section2 #flex_box1 #two_icons #fast_delivery{
+                 display: flex;
+            }
+            #section2 #flex_box1 #two_icons #fast_delivery #growth_icon{
+                margin: 0px 0.5em 0px 0px ;
+                
+                /* border: 1px solid white; */
+                height: 3em;
+                display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            }
+            #section2 #flex_box1 #two_icons #fast_delivery #growth_icon #i{
+                font-size: 1.5em;
+                padding: 0.4em 0.5em;
+                color: #007aff;
+                border-radius: 0.3em;
+                background: color-mix(in srgb, #208bf4, transparent 90%);
+            }
+            #section2 #flex_box1 #two_icons #fast_delivery #growth_icon_text p{
+                font-size: 0.9em;
+            }
+            #section2 #flex_box1 #two_icons #fast_delivery #growth_icon_text b,p{
+                color: white;
+                line-height: 0px;
+            }
+             #section2 #flex_box1 #button1{
+              /* border: 1px solid ; */
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+              margin-top: 2em;
+              border-radius: 0.5em;
+              color: white;
+               background-color: rgb(30, 104, 200);
+               transition:1s
+               
+           }
+           #section2 #flex_box1 #button1 b .material-symbols-outlined{
+            transform: translateY(0.3em);
+                  /* border: 1px solid; */
+                  margin:0px;
+                  padding:0px;
+           }
+             
+            #section2 #flex_box1 #button2{
+               border: 1px solid ;
+              padding:1.3em 1.2em 1.0em 1.2em;
+              font-size: 1em;
+              margin-top: 2em;
+               border-radius: 0.5em;
+               color: rgb(255, 255, 255);
+               background-color:rgb(55, 54, 54) ;
+               opacity: 0.9;
+               margin-left: 0.5em;
+               
+           }
+           #section2 #flex_box2 #img1{
+            width: 32.5em;
+            height: 26em;
+            border: 1px solid white;
+            border-radius: 0.5em;
+            position: absolute;
+            top: 4em;
+            right: 0px;
+            box-shadow: 0px 0px 10px 0.1px white;
+           }
+           #section2 #flex_box2 #img2{
+            width: 22em;
+            height: 19em;
+            border: 5px solid rgb(0, 0, 0);
+            border-radius: 0.5em;
+            position: absolute;
+            top: 24.5em;
+            left: 0px;
+           transform: translateX(-3em);
+           box-shadow: 0px 0px 10px 0.1px white;
+           }
+           #section2 #flex_box2 #award_logo {
+            position: absolute;
+            top: 20em;
+            right: -4em;
+            width: 12em;
+            height: 5em;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 0.5em;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #0b1727;
+            
+             animation: san 5s ease-in-out infinite; 
+            
+           }
+          
+            #section2 #flex_box2 #award_logo #logo i{
+            color: white;
+            font-size: 1.5em;
+            padding: 0.4em 0.5em;
+            background-color:  rgb(30, 104, 200);
+            border-radius: 0.25em;
+            
+           }
+           #section2 #flex_box2 #award_logo #text b{
+                  color: white;
+                  font-size: 0.9em;
+           }
+           #section2 #flex_box2 #award_logo #text p{
+                  color: rgba(255, 255, 255, 0.401);
+                  font-size: 0.75em;
+           }
+
+
+
+           /* section3 */
+           #section3{
+            background-color: #020c19;
+            width: 100%;
+            height: 500vh;
+            display: flex;
+            align-items: center;
+            /* justify-content: center; */
+            flex-direction: column;
+            /* border: 1px solid rgb(255, 255, 255); */
+           }
+            #section3 #part1{
+            width: 100%;
+            height: 10em;
+            /* border: 1px solid rgb(255, 249, 249); */
+            display: flex;
+            flex-direction: column-reverse;
+            
+            align-items: center;
+           }
+             #section3 #part1 div{
+                width: 4em;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5em 1em;
+            border-radius: 0.75em;
+             background: color-mix(in srgb, #208bf4, transparent 90%);
+           }
+             #section3 #part1 div b{
+            color:#007aff;
+            font-size: 0.9em;
+           }
+           #section3 #part1 h1{
+            color:#ffffff;
+           }
+            #section3 #part1 h1 span{
+            color:#007aff;
+           }
+           #section3 #part2{
+            /* border: 1px solid white; */
+            
+            display: flex;
+            justify-content: center;
+            
+           }
+           #section3 #part2 #text{
+            margin-top: 1.5em;
+            /* border: 1px solid white; */
+            width: 85%;
+            height: 10em;
+            text-align: center;
+           }
+           #section3 #part2 #text h1{
+            color: #ffffff;
+           }
+           #section3 #part2 #text p{
+            line-height: 1.5em;
+            margin: 0px;
+             color: rgba(255, 255, 255, 0.652);
+           }
+           #section3 #part3{
+             
+            width: 100%;
+            /* height: 50em; */
+            /* border: 1px solid rgb(241, 0, 0); */
+            display: flex;
+            justify-content: center;
+            
+
+           }
+            #section3 #part3 #items{
+            margin-top: 1.5em;
+            /* border: 1px solid white; */
+            width: 85%;
+            /* height: 40em; */
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+           }
+           #section3 #part3 #items #item1{
+            margin-top: 1.5em;
+            /* border: 1px solid white; */
+            width: 26em;
+            height: 27em;
+            background: color-mix(in srgb, #208bf4, transparent 90%);
+            border-radius: 1em;
+
+           }
+            #section3 #part3 #items #item1 #logo {
+                background: color-mix(in srgb, #208bf4, transparent 90%);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 3.5em;
+                height: 3.25em;
+                margin: 2em 2em 2em 1.5em;
+                border-radius: 0.5em;
+            }
+            #section3 #part3 #items #item1 #logo i{
+                
+                color: #007aff;
+                font-size: 1.75em;
+                
+            }
+             #section3 #part3 #items #item1 h2 {
+                color: #ffffff;
+                margin:0em 0em 0em  0.9em;
+                display: inline-block;
+            }
+              #section3 #part3 #items #item1 p {
+                color: rgba(255, 255, 255, 0.652);
+                margin:0.75em 1.5em  0.5em  1.5em;
+                display: inline-block;
+                line-height: 1.5em;
+            }
+            #section3 #part3 #items #item1 #right  {
+                display: flex;
+                height: 1em;
+                /* border: 2px solid wheat; */
+                margin: 1em 0em 0em 1.5em;
+            }
+             #section3 #part3 #items #item1 #right i {
+                color: #007aff;
+                margin-top: 0.2em;
+            }
+            #section3 #part3 #items #item1 #right p {
+                color: #ffffff;
+                padding: 0em;
+                margin: 0em 0em 0em 0.75em;
+            }
+              #section3 #part3 #items #item1 #button1{
+              border: 0px solid ;
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+              margin-top: 2em;
+              border-radius: 0.5em;
+              color: white;
+              background-color: transparent;
+               transition:1s
+               
+           }
+           #section3 #part3 #items #item1 #button1 b{
+            color: #007aff;
+           }
+           #section3 #part3 #items #item1 #button1 b .material-symbols-outlined{
+            transform: translateY(0.3em);
+                  /* border: 1px solid; */
+                  margin:0px;
+                  padding:0px;
+           }
+           #section3 #part4{
+            display: flex;
+            width: 85%;
+            height: 15em;
+            border-radius: 1em;
+            /* border:2px solid  red; */
+            margin-top: 4em;
+                background: linear-gradient(135deg, #208bf4,
+ color-mix(in srgb,#208bf4, #8b5cf6 30%));
+           }
+
+
+
+
+ #section3 #part4 #part4_1{
+    width: 60%;
+ }
+             #section3 #part4 #part4_1 #ReadytoStart b{
+            margin: 0px;
+            padding: 0px;
+            color:#ffffff;
+            font-size: 0.95em;
+
+            
+          }
+           #section3 #part4 #part4_1 #ReadytoStart{
+            /* border: 1px solid; */
+            display: inline-block;
+            padding: 0.5em 1em;
+            margin: 4em 0em 0em 4em;
+            border-radius: 1em;
+            background: color-mix(in srgb, #ffffff, transparent 80%);
+            font-size: 0.8em;
+            
+         }
+         #section3 #part4 #part4_1 h1{
+            color: #ffffff;
+            margin: 0.5em  1.5em ;
+
+         }
+           #section3 #part4 #part4_1 p{
+            color: #fce3e3c3;
+            margin: 1em  3.25em ;
+            line-height: 1.5em;
+
+         }
+         #section3 #part4 #part4_2{
+            display: flex;
+            width: 34%;
+            justify-content: center;
+            align-items: center;
+         }
+            #section3 #part4 #part4_2 #button1{
+              /* border: 1px solid ; */
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+                            border-radius: 0.5em;
+              color: rgb(30, 104, 200);
+               background-color:white; 
+               transition:1s;
+               border: 1px solid;
+               width: 15em;
+               height:4em ;
+               
+           }
+               #section3 #part4 #part4_2 #button2{
+              /* border: 1px solid ; */
+              padding:0.7em 1.75em 1.05em 1.75em;
+              font-size: 1em;
+              border-radius: 0.5em;
+              color: white;
+              margin-left: 1em;
+               background-color:transparent; 
+               transition:1s;
+               border: 1px solid white;
+               width: 20em;
+               height:4em ;
+               
+           }
+             #section3 #part4 #part4_2 #button1 b .material-symbols-outlined{
+                  transform: translateY(0.3em);
+                  /* border: 1px solid; */
+                  margin:0px;
+                  padding:0px;
+           }
+           
+   #part5 #part1{
+            width: 100%;
+            height: 15em;
+            /* border: 1px solid rgb(255, 249, 249); */
+            display: flex;
+            flex-direction: column-reverse;
+            
+            align-items: center;
+           }
+             #part5 #part1 div{
+                width: 4em;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5em 1em;
+            border-radius: 0.75em;
+             background: color-mix(in srgb, #208bf4, transparent 90%);
+           }
+             #part5 #part1 div b{ 
+            color:#007aff;
+            font-size: 0.9em;
+           }
+           #part5 #part1 h1{
+            color:#ffffff;
+           }
+           #part5 #part1 h1 span{
+            color:#007aff;
+           }
+           #part6{
+            /* width: 85%; */
+            height: 5em;
+            /* border: 1px solid white; */
+            display: flex;
+            color: aliceblue;
+            justify-content: space-around;
+            align-items: center;
+           }
+           #part6 div{
+            padding: 1em 1.5em;
+            margin: 1em;
+            border-radius: 0.5em;
+             background: color-mix(in srgb, #36bcf5ef, transparent 90%);
+            font-size: 0.9em;
+            color: rgb(255, 255, 255);
+           }
+            #part6 div:hover{
+                     background: linear-gradient(135deg, #208bf4,color-mix(in srgb,#208bf4, #8b5cf6 30%));           
+                     }
+             
+      
+           #part7{
+            width: 85%;
+            /* height: 50em; */
+            /* border: 1px solid white; */
+            display: flex;
+            flex-wrap: wrap;
+           
+           }
+            #part7 #item2{
+            width: 31%;
+            /* height: 31em; */
+            border: 1px solid rgba(61, 56, 56, 0.642);
+            display: flex;
+            border-radius: 0.5em;
+            align-items: center;
+            flex-direction: column;
+            margin: 1.5em 0.5em;
+             overflow: hidden;
+             /* display: none; */
+             
+
+           }
+           #part7 #item2 img{
+            width: 100%;
+            height: 50%;
+           }
+           #part7 #item2 #margin{
+            width: 90%;
+            color: #ffffff;
+            /* border: 1px solid white; */
+           }
+           #part7 #item2 #margin #text{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #ffffff;
+           }
+           #part7 #item2 #margin #text h5{
+            margin: 2em 0em 1.5em 0em;
+            color: #007aff;
+           }
+         
+          
+
+           #part7 #item2 #margin #text P{
+            display: flex;
+            color: #8882827f;
+           }
+           #part7 #item2 #margin h3{
+            margin: 0px;
+           }
+           #part7 #item2 #margin p{
+            margin-top:1em;
+            line-height: 1.5em;
+            font-size: 0.9em;
+           }
+           #part7 #item2 #margin button{
+            margin:0.15em;
+            padding:0.5em 0.75em;
+            border-radius: 0.5em;
+            border: 0px;
+            font-size: 0.8em;
+            color: #007aff;
+            font-weight: bold;
+            background: color-mix(in srgb, #36bcf5ef, transparent 90%);
+           }
+            #part7 #item2 #margin #button1{
+              border: 0px solid ;
+              padding:0.7em 1.75em 1.25em 0em;
+              font-size: 1em;
+              
+              border-radius: 0.5em;
+              background-color: transparent;
+               transition:1s
+               
+           }
+          #part7 #item2 #margin #button1 b{
+            color: #007aff;
+            font-size: 0.9em;
+            color: white;
+           }
+           #part7 #item2 #margin #button1 b .material-symbols-outlined{
+            transform: translateY(0.33em);
+                  /* border: 1px solid; */
+                  margin:0px;
+                  padding:0px;
+           }
+             
+    </style>
+</head>
+<body>
+    
+    <div id="nav"> 
+        <div id="forma">
+             <h1>Forma.</h1>
+        </div>
+
+        <div id="nav_ul">
+              <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>services</li>
+                <li>Portfolio</li>
+                <li>Team</li>
+                <li>Dropdown</li>
+                <li>Contact</li>
+              </ul>
+        </div>
+             
+        <div id="get_logo">
+                <button >Get Started</button>
+               <i class="bi bi-list" onclick="navlist()"></i>
+
+        </div>
+    </div>
+
+
+
+              <div id="nav_display">
+                <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>services</li>
+                <li>Portfolio</li>
+                <li>Team</li>
+                <li>Dropdown</li>
+                <li>Contact</li>
+              </ul>
+              </div>
+
+
+
+
+
+    <div id="body1">
+        <div id="new_feature_launch">
+                <div id="text">
+                    <b>✨ New Feature Launch</b>
+                </div>
+                <h1>Accelerate Your Business Growth</h1>
+                <p>Our powerful SaaS platform helps modern teams increase productivity by 40% and reduce operational costs. Join over 10,000+ companies already transforming their workflow.</p>
+                <button id="button1"><b>Start Free Trail <span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                <button id="button2"><b>Watch Demo 
+<span class="material-symbols-outlined">
+play_circle
+</span>
+                                     </b>
+                </button>
+            </div>
+        <div id="picture">
+                   <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/misc/misc-17.webp" alt="eeeee">
+                   <div id="picture_icons" class="floating_icons">
+                         <div id="growth_icon">
+                           <i id="svg" class="bi bi-graph-up" ></i>
+
+                        </div>
+                        <div id="growth_icon_text">
+                            <b>+127%</b>
+                            <p>Revenue Growth</p>
+                        </div>
+
+                   </div>
+
+
+                    <div id="picture_icons2" class="floating_icons">
+                         <div id="growth_icon">
+                           <i id="svg" class="bi bi-clock"></i>
+
+                        </div>
+                        <div id="growth_icon_text">
+                            <b>2.5K</b>
+                            <p>Active Users</p>
+                        </div>
+
+                   </div>
+
+
+
+
+                   <div id="picture_icons3" class="floating_icons">
+                         <div id="growth_icon">
+                           <i id="svg" class="bi bi-people"></i>
+
+                        </div>
+                        <div id="growth_icon_text">
+                            <b>40%</b>
+                            <p>Time saved</p>
+                        </div>
+
+                   </div>
+                   
+        </div>
+
+    </div>
+
+
+
+
+    <!-- <section>
+
+    </section> -->
+    <div id="section2">
+        <div id="flex_box1">
+            <div id="About_us">
+                <b>About us</b>
+            </div>
+            <h1 id="heading">We Build Digital Products That Drive Growth</h1>
+            <p id="description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+            <div id="four_boxes">
+                <div id="first_box" class="four_boxes">
+                    <h1 >150</h1>
+                    <p>Projects Delivered</p>
+                </div>
+                <div id="second_box" class="four_boxes">
+                    <h1>85</h1>
+                    <p>Happy Clients</p>
+                </div>
+                 <div id="third_box" class="four_boxes">
+                    <h1>12</h1>
+                    <p>Years Experience</p>
+                </div>
+                <div id="fourth_box" class="four_boxes">
+                     <h1>95</h1>
+                    <p>Client Retention</p>
+                </div>
+            </div>
+
+
+            <div id="two_icons">
+                <div id="fast_delivery" >
+                        <div id="growth_icon">
+                          <i id="i" class="bi bi-lightning-charge-fill"></i>
+
+                        </div>
+                        <div id="growth_icon_text">
+                            <b>Fast Delivery</b>
+                            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+                        </div>
+
+                </div>
+                <div id="fast_delivery" >
+                        <div id="growth_icon">
+                           <i id="i" class="bi bi-shield-check"></i>
+
+                        </div>
+                        <div id="growth_icon_text">
+                            <b>Quality Assured</b>
+                            <p>Sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+                        </div>
+
+                </div>
+            </div>
+
+                <button id="button1"><b>Start Your Project<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                <button id="button2"><b>View Portfolio </b></button>
+
+
+
+
+        </div>
+        <div id="flex_box2">
+                    
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/about/about-7.webp" alt="" id="img1">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/about/about-square-5.webp" alt="" id="img2">
+                    <div id="award_logo" class="floating_icons" >
+                        <div id="logo">
+                            <i class="bi bi-award-fill"></i>
+                        </div>
+                        
+                        <div id="text">
+                            <b>Award Winning</b>
+                            <p>Digital Agency 2024
+</p>
+                        </div>
+                    </div>
+                  
+        </div>
+    </div>
+
+
+    <div id="section3">
+        <div id="part1">
+            <h1>Check Our <span>Services</span> </h1>
+            <div><b>SERVICES</b></div>
+        </div>
+        <div id="part2">
+              <div id="text">
+                <h1>Comprehensive Digital Solutions</h1>
+                <p>We deliver end-to-end digital services that drive growth, enhance user experience, and transform your  business vision into reality.</p>
+              </div>
+        </div>
+        <div id="part3">
+                <div id="items">
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-palette"></i>
+                            </div>
+                            <h2>Brand Identity Design</h2>
+                            <p>Create memorable brand experiences with strategic design that resonates with your target audience and sets you apart.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Logo & Visual Identity</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Brand Guidelines</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Marketing Materials</p>
+                            </div>
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                    </div>
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-layout-text-window-reverse"></i>
+                            </div>
+                            <h2>UI/UX Design</h2>
+                            <p>Design intuitive, user-centered interfaces that enhance engagement and deliver exceptional digital experiences.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>User Research & Testing</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Wireframing & Prototyping</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Interaction Design</p>
+                            </div>
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                    </div>
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <h2>Web Development</h2>
+                            <p>Build fast, scalable, and secure web applications using cutting-edge technologies and best development practices.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Custom Web Applications</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>E-commerce Solutions</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>API Integration</p>
+                            </div>
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                    </div>
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-phone"></i>
+                            </div>
+                            <h2>Mobile App Design</h2>
+                            <p>Craft engaging mobile experiences with native and cross-platform designs that users love to interact with daily.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>iOS & Android Design</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Cross-platform Solutions</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>App Store Optimization</p>
+                            </div>
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                    </div>
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-megaphone"></i>
+                            </div>
+                            <h2>Digital Marketing</h2>
+                            <p>Drive measurable results with data-driven marketing strategies that increase visibility and convert prospects into customers.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Social Media Marketing</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Content Strategy</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>PPC Campaigns</p>
+                            </div>
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                    </div>
+                    <div id="item1">
+                            <div id="logo">
+                                <i class="bi bi-search"></i>
+                            </div>
+                            <h2>SEO Optimization</h2>
+                            <p>Improve search rankings and organic traffic with comprehensive SEO strategies tailored to your business goals.</p>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Technical SEO Audit</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Keyword Research</p>
+                            </div>
+                            <div id="right">
+                                <i class="bi bi-check-circle"></i>
+                                <p>Link Building</p>
+                            </div> 
+                            <button id="button1"><b>Explore Service<span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                        </button>
+                    </div>
+
+                </div>
+        </div>
+        <div id="part4">
+            <div id="part4_1">
+                <div id="ReadytoStart">
+                    <b>READY TO START?</b>
+                </div>
+                 <h1>Transform Your Digital Presence Today</h1>
+                 <p>Partner with us to create innovative solutions that drive real business results. Let's build something extraordinary together.</p>
+
+            </div>
+            <div id="part4_2">
+                <button id="button1"><b>Get Started
+                     <span class="material-symbols-outlined">
+                                                              arrow_right_alt
+                                                        </span>
+                                    </b>
+                </button>
+                <button id="button2"><b>Schedule Consultation
+                                    </b>
+                </button>
+            </div>
+            
+
+        </div>
+        <div id="part5">
+                <div id="part1">
+                    <h1>Check Our <span> Portfolio</span> </h1>
+                    <div><b> PORTFOLIO</b></div>
+                </div>
+        </div>
+        <div id="part6">
+             <div id="all" onclick="abc('.item5')">All</div>
+             <div onclick="abc('.WEB_DEVELOPMENT')">Web Development</div>
+             <div onclick="abc('.MOBILE_APPS')">Mobile Apps</div>
+             <div onclick="abc('.BRANDING')">Branding</div>
+             <div onclick="abc('.UIUX_DESIGN')">UI/UX Design</div>
+        </div>
+        <div id="part7">
+               <div id="item2" class="WEB_DEVELOPMENT item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-1.webp" alt="">
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>WEB DEVELOPMENT</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Enterprise Analytics Dashboard</h3>
+                          <p>Nulla porttitor accumsan tincidunt. Vivamus suscipit tortor eget felis porttitor volutpat.</p>
+                           <button>React</button>
+                          <button>TypeScript</button>
+                          <button>Node.js</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+
+                 <div id="item2" class="MOBILE_APPS item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-3.webp" alt="">
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>MOBILE APPS</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Fitness Tracking Application</h3>
+                          <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</p>
+                           <button>Flutter</button>
+                          <button>Firebase</button>
+                          <button>ML Kit</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2" class="BRANDING item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-5.webp" alt="">
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>BRANDING</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Tech Startup Brand Identity</h3>
+                          <p>Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui.</p>
+                           <button>Illustrator</button>
+                          <button>Figma</button>
+                          <button>After Effects</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2" class="UIUX_DESIGN item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-7.webp" alt="">
+                    <div id="margin">
+                         <div id="text">
+                              <h5>UI/UX DESIGN</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Cloud-Based SaaS Platform</h3>
+                          <p>Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.</p>
+                           <button>Figma</button>
+                          <button>Prototyping</button>
+                          <button>Design System</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2" class="WEB_DEVELOPMENT item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-2.webp" alt="">
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>WEB DEVELOPMENT</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Multi-Vendor E-commerce</h3>
+                          <p>Donec sollicitudin molestie malesuada. Curabitur arcu erat, accumsan id imperdiet et.</p>
+                           <button>Vue.js</button>
+                          <button>Shopify</button>
+                          <button>GraphQL</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2" class="MOBILE_APPS item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-4.webp" alt="">
+
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>MOBILE APPS</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Digital Banking Solution</h3>
+                          <p>Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+                           <button>React Native</button>
+                          <button>Biometrics</button>
+                          <button>Secure API</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2" class="WEB_DEVELOPMENT item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-6.webp" alt="">
+
+
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>WEB DEVELOPMENT</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Property Listing Platform</h3>
+                          <p>Cras ultricies ligula sed magna dictum porta. Nulla quis lorem ut libero malesuada.</p>
+                           <button>Next.js</button>
+                          <button>Maps API</button>
+                          <button>PostgreSQL</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                
+                 <div id="item2" class="BRANDING item5">
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-9.webp" alt="">
+
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>BRANDING</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Restaurant Chain Rebrand</h3>
+                          <p>Pellentesque in ipsum id orci porta dapibus. Sed porttitor lectus nibh.</p>
+                           <button>Brand Strategy</button>
+                          <button>Print Design</button>
+                          <button>Packaging
+</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                 <div id="item2"  class="UIUX_DESIGN item5"> 
+                    <img src="https://bootstrapmade.com/content/demo/Forma/assets/img/portfolio/portfolio-8.webp" alt="">
+
+
+                    <div id="margin">
+                         <div id="text">
+                              <h5>UI/UX DESIGN</h5>
+                              <p>2024</p>
+                          </div>
+                          <h3>Patient Management Portal</h3>
+                          <p>Quisque velit nisi, pretium ut lacinia in, elementum id enim.</p>
+                           <button>Sketch</button>
+                          <button>InVision</button>
+                          <button>User Testing</button><br>
+                          <button id="button1"><b>View Case Study<span class="material-symbols-outlined">  arrow_right_alt   </span> </b></button>
+                    </div>
+                </div>
+                
+        </div>
+             
+    </div>
+
+   <script>
+    var display=true
+  function navlist() {
+   if(display){
+    document.getElementById("nav_display").style.display="block";
+    display=false
+   }
+   else{
+     document.getElementById("nav_display").style.display="none";
+     display=true
+   }
+  }
+
+  function abc(classname){
+     
+    const a=document.querySelectorAll(".item5");
+    a.forEach(function(k){
+         k.style.display="none";
+    })
+     const b=  document.querySelectorAll(classname);
+     b.forEach(function(k){
+         k.style.display="block";
+    })
+
+  }
+</script>
+
+
+</body>
+</html>
